@@ -1,0 +1,33 @@
+/*css is so much hell*/
+/*bloody syntax*/
+
+/*css reset ig */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.index-page{
+    background-color: #0f0f0f;
+}
+
+.corner-link{
+    color:#084376;
+    display: flex;
+    width: fit-content;
+    margin-top: 50px;
+}
+
+.index-navigation{
+    display: flex;
+    flex-direction:row;
+    justify-content: end;
+    gap:calc(30px);
+    margin-right: 10px;
+}
+
+.index-navigation a{
+    text-decoration: none;
+
+}
