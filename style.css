@@ -1,0 +1,69 @@
+/* CSS RESET without shame sry */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    line-height: 1.5;
+    font-family: Arial, sans-serif;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+
+
+:root {
+    --bg: #F5F5F2;
+    --bg-surface: #E6E6E1;
+    --bg-dark: #0E0E10;
+    --text: #0E0E10;
+    --text-muted: #55554F;
+    --text-on-dark: #F5F5F2;
+    --text-on-dark-muted: #C9C9C2;
+    --text-on-dark-dim: #A1A19A;
+    --text-on-accent: #0E0E10;
+    --accent: #E8501F;
+    --accent-on-dark: #FF6A3D;
+    --border: #D4D4CE;
+    --border-dark: #2A2A2E;
+    --font-heading: 'Space Grotesk', Inter, sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+}
+
+.index-landing{
+    background-color: var(--bg-surface);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+.index-header{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+#corner-logo{
+    width: clamp(10px);
+}
+
+.index-navigation a{
+    text-decoration: none;
+}
