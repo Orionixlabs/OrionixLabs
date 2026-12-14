@@ -60,10 +60,13 @@ button, input, textarea, select {
     min-height: 100dvh;
 }
 
-#corner-logo{
-    width: clamp(10px);
+.corner-logo{
+    width: clamp(28px, 3vw, 40px);
 }
 
+@media screen {
+    
+}
 .index-navigation a{
     text-decoration: none;
 }
