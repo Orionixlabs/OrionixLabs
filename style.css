@@ -69,4 +69,5 @@ button, input, textarea, select {
 }
 .index-navigation a{
     text-decoration: none;
+    color: var(--text);
 }
