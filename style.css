@@ -46,28 +46,44 @@ button, input, textarea, select {
 }
 
 .index-landing{
-    background-color: var(--bg-surface);
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
-    min-height: 100dvh;
+    background-color: var(--bg) ;
 }
 
 .index-header{
     display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    min-height: 100dvh;
+    flex-direction: row;
+    border: 1px var(--border-dark) solid;
+    padding: 2vw;
+    padding-left: 1vw;
+}
+
+.index-navigation{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.nav-brand{
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
 }
 
 .corner-logo{
-    width: clamp(28px, 3vw, 40px);
+    width: clamp(24px, 2.5vw, 28px);
 }
 
-@media screen {
-    
-}
-.index-navigation a{
+.brand-name{
     text-decoration: none;
+    color: var(--text-on-accent);
+    font-size:  clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
+}
+
+.nav-links a{
+    text-decoration: none;
+    font: var(--font-mono);
     color: var(--text);
 }
