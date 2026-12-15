@@ -54,9 +54,10 @@ button, input, textarea, select {
 .index-header{
     display: flex;
     flex-direction: row;
-    border: 1px var(--border-dark) solid;
-    padding: 2vw;
+    border-bottom: 1px var(--border-dark) solid;
+    padding: 1.5vw;
     padding-left: 1vw;
+    margin-bottom: 3vw;
 }
 
 .index-navigation{
@@ -73,17 +74,26 @@ button, input, textarea, select {
 }
 
 .corner-logo{
+    display: flex;
     width: clamp(24px, 2.5vw, 28px);
 }
 
 .brand-name{
+    display: flex;
     text-decoration: none;
     color: var(--text-on-accent);
     font-size:  clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
 }
 
+.nav-links{
+    display: flex;
+    flex-direction: row;
+    gap: clamp(10px, 2.5vw, 32px);
+    
+}
+
 .nav-links a{
     text-decoration: none;
-    font: var(--font-mono);
+    font-family: var(--font-mono);
     color: var(--text);
 }
