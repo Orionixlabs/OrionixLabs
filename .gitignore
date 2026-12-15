@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# secrets
+.env
+.env.local
+
+# build output
+dist/
+build/
+
+# misc
+.DS_Store
+*.log
+.prettierrc
